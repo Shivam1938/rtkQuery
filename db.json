@@ -1,0 +1,64 @@
+{
+  "posts": [
+    {
+      "title": "Post1",
+      "body": "Some random posts",
+      "userId": 23,
+      "id": "1"
+    },
+    {
+      "title": "Post2",
+      "body": "Another random posts",
+      "userId": 25,
+      "id": "2"
+    },
+    {
+      "title": "Post3",
+      "body": "Some Another random posts",
+      "userId": 26,
+      "id": "3"
+    },
+    {
+      "title": "Post4",
+      "body": "NewPost",
+      "userId": 134.8242920789122,
+      "id": "Lh--jQioSVk"
+    },
+    {
+      "title": "Post5",
+      "body": "HEHEHEHEHE",
+      "userId": 643.0189350051372,
+      "id": "nhCWJUJwiuk"
+    },
+    {
+      "title": "Post 6",
+      "body": "HAHAHAHA",
+      "userId": 270.6473806807681,
+      "id": "zAV0lIzlNW0"
+    },
+    {
+      "title": "Post 7",
+      "body": "Noice",
+      "userId": 310.7384893102151,
+      "id": "5707s0fJ4Sk"
+    },
+    {
+      "title": "Post 8",
+      "body": "LALALALALA",
+      "userId": 618.7829721006207,
+      "id": "IKN9C_ecn7k"
+    },
+    {
+      "title": "oooo",
+      "body": "vvvv",
+      "userId": 879.2417242633122,
+      "id": "U9NtMtNj3FI"
+    },
+    {
+      "title": "jnjsbaj",
+      "body": "bsjdbksnk",
+      "userId": 33.29234830342065,
+      "id": 882
+    }
+  ]
+}
